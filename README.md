@@ -5,8 +5,7 @@ A 6-DOF **leader–follower robotic arm system** capable of real-time teleoperat
 This project is based on the open-source design from SO-ARM100 GitHub Repository and demonstrates robotic teleoperation, kinematics, and real-time control.
 
 ---
-images :- blob:https://web.whatsapp.com/784af5be-48cd-4774-a98a-09791c019aaf
-          blob:https://web.whatsapp.com/ca274055-69c9-4b82-aee2-ba1e9caa2051
+
 
 
 ---
